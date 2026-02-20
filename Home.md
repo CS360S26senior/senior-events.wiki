@@ -17,7 +17,7 @@ This space contains our team details, meeting minutes, and key project updates.
 
 ## Meeting Minutes
 
-* 20-Feb-2026
+* [20-Feb-2026] (https://github.com/CS360S26senior/senior-events/wiki/Meeting-Minutes-:-20%E2%80%90Feb%E2%80%902026)
 
 ## Project Milestones
 * Part 1
