@@ -1,3 +1,4 @@
+# Project Wiki ‐ Senior (Group 43)
 # Project:  Campus Event Discovery and Management Platform
 
 This space contains our team details, meeting minutes, and key project updates.
